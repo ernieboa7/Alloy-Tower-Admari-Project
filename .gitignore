@@ -1,0 +1,51 @@
+# -------------------------
+# Python cache & builds
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Environment variables
+.env
+.env.*
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# -------------------------
+# Project-specific ignores
+# -------------------------
+
+# Data folder (as requested)
+data/
+
+
+
+# Temporary or output files
+*.tmp
+*.bak
